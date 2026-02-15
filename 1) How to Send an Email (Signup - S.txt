@@ -1,0 +1,14 @@
+1) How to Send an Email (Signup - Send OTP)
+When a user signs up in a website, we usually send a verification email. Inside this email, we send
+a code called OTP (One-Time Password). This code is used only one time and expires after a few
+minutes. Steps: 1. The user enters email and password. 2. The server generates a random OTP. 3.
+The OTP is saved in the database for a short time. 4. The OTP is sent to the user's email. 5. The
+user enters the OTP to verify the account. In Node.js, we can use libraries like Nodemailer to send
+emails.
+
+
+2) Asymmetric Encryption
+Asymmetric encryption is a security method that uses two different keys: - Public Key: used to
+encrypt the data. - Private Key: used to decrypt the data. If someone encrypts a message using the
+public key, only the private key can decrypt it. This method is used in HTTPS, digital signatures,
+and secure communication. A common algorithm used for asymmetric encryption is RSA.
